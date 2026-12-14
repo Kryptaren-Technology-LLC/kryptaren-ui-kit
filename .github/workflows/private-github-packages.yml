@@ -1,0 +1,86 @@
+name: Publish private GitHub packages
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/private-github-packages.yml']
+permissions:
+  contents: read
+  packages: write
+concurrency: kryptaren-private-packages
+jobs:
+  publish:
+    if: github.repository == 'Kryptaren-Technology-LLC/kryptaren-ui-kit'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: 439782dc17f78a288871b50f24b015da739951b3
+          persist-credentials: false
+      - name: Repack the verified preview for the organization registry
+        shell: bash
+        run: |
+          set -euo pipefail
+          bundle="$GITHUB_WORKSPACE/releases/v0.5.8-preview.5"
+          (cd "$bundle" && sha256sum -c SHA256SUMS)
+          mkdir -p "$RUNNER_TEMP/gh-packages/out"
+          for p in ui-kit ui-kit-cli; do
+            case "$p" in
+              ui-kit) v=0.5.8-preview.5 ;;
+              ui-kit-cli) v=0.1.4-preview.1 ;;
+            esac
+            dir="$RUNNER_TEMP/gh-packages/$p"
+            mkdir -p "$dir"
+            tar -xzf "$bundle/kryptaren-$p-$v.tgz" --strip-components=1 -C "$dir"
+            (
+              cd "$dir"
+              node - "$p" "$v" <<'JS'
+          const fs = require('node:fs');
+          const [, , name, version] = process.argv;
+          const pkg = JSON.parse(fs.readFileSync('package.json', 'utf8'));
+          if (pkg.name !== '@kryptaren/' + name || pkg.version !== version) throw Error('Unexpected package');
+          pkg.name = '@kryptaren-technology-llc/' + name;
+          pkg.publishConfig = { registry: 'https://npm.pkg.github.com/', access: 'restricted', tag: 'preview' };
+          fs.writeFileSync('package.json', JSON.stringify(pkg, null, 2) + '\n');
+          for (const file of ['README.md', 'docs/integrations.md', 'bin/kryptaren-ui.mjs']) {
+            if (fs.existsSync(file)) {
+              fs.writeFileSync(file, fs.readFileSync(file, 'utf8')
+                .replaceAll('@kryptaren/ui-kit', '@kryptaren-technology-llc/ui-kit'));
+            }
+          }
+          JS
+              npm pack --ignore-scripts --pack-destination "$RUNNER_TEMP/gh-packages/out" --loglevel=warn
+            )
+          done
+          node "$RUNNER_TEMP/gh-packages/ui-kit-cli/bin/kryptaren-ui.mjs" --version
+      - name: Publish restricted preview packages
+        shell: bash
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          export NPM_CONFIG_USERCONFIG="$RUNNER_TEMP/gh-packages/npmrc"
+          umask 077
+          printf '%s\n' '@kryptaren-technology-llc:registry=https://npm.pkg.github.com/' '//npm.pkg.github.com/:_authToken=${NODE_AUTH_TOKEN}' > "$NPM_CONFIG_USERCONFIG"
+          for p in ui-kit ui-kit-cli; do
+            case "$p" in
+              ui-kit) v=0.5.8-preview.5 ;;
+              ui-kit-cli) v=0.1.4-preview.1 ;;
+            esac
+            npm publish "$RUNNER_TEMP/gh-packages/out/kryptaren-technology-llc-$p-$v.tgz" --registry=https://npm.pkg.github.com/ --access=restricted --tag=preview --ignore-scripts --fetch-retries=0 --loglevel=warn
+          done
+      - name: Verify GitHub package visibility
+        shell: bash
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          for p in ui-kit ui-kit-cli; do
+            actual=
+            for attempt in 1 2 3; do
+              if actual="$(gh api "/orgs/Kryptaren-Technology-LLC/packages/npm/$p" --jq .visibility)"; then break; fi
+              sleep 3
+            done
+            test "$actual" = private
+            printf '%s: %s\n' "$p" "$actual"
+          done
