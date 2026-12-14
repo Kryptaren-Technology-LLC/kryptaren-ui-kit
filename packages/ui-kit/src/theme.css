@@ -1,0 +1,35 @@
+/* Layer 1: approved graphite and Safir base tokens. See tokens.css.
+   Layer 2: conditional, scoped aliases for project accent roles ONLY.
+   Layer 3: components depend on semantic aliases, not raw hex values. */
+:where([data-kr-project-accent="true"][data-kr-theme="light"],[data-kr-project-accent="true"][data-kr-theme="auto"]){
+  --kr-action:var(--kr-project-l-accent);
+  --kr-action-text:var(--kr-project-l-on);
+  --kr-action-hover:var(--kr-project-l-hover);
+  --kr-action-pressed:var(--kr-project-l-pressed);
+  --kr-focus:var(--kr-project-l-accent);
+  --kr-link:var(--kr-project-l-accent);
+  --kr-link-hover:var(--kr-project-l-hover);
+  --kr-secondary-text:var(--kr-project-l-accent);
+}
+:where([data-kr-project-accent="true"][data-kr-theme="dark"]){
+  --kr-action:var(--kr-project-d-accent);
+  --kr-action-text:var(--kr-project-d-on);
+  --kr-action-hover:var(--kr-project-d-hover);
+  --kr-action-pressed:var(--kr-project-d-pressed);
+  --kr-focus:var(--kr-project-d-accent);
+  --kr-link:var(--kr-project-d-accent);
+  --kr-link-hover:var(--kr-project-d-hover);
+  --kr-secondary-text:var(--kr-project-d-accent);
+}
+@media(prefers-color-scheme:dark){
+  :where([data-kr-project-accent="true"][data-kr-theme="auto"]){
+    --kr-action:var(--kr-project-d-accent);
+    --kr-action-text:var(--kr-project-d-on);
+    --kr-action-hover:var(--kr-project-d-hover);
+    --kr-action-pressed:var(--kr-project-d-pressed);
+    --kr-focus:var(--kr-project-d-accent);
+    --kr-link:var(--kr-project-d-accent);
+    --kr-link-hover:var(--kr-project-d-hover);
+    --kr-secondary-text:var(--kr-project-d-accent);
+  }
+}

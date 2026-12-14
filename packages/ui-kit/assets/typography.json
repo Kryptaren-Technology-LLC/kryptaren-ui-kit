@@ -1,0 +1,22 @@
+{
+  "fonts": {
+    "spaceGrotesk": {"name":"Space Grotesk","weights":[700],"usage":"Marka ve ekran başlığı"},
+    "inter": {"name":"Inter","weights":[400,700],"usage":"Varsayılan UI ve gövde metni"},
+    "dmMono": {"name":"DM Mono","weights":[400],"usage":"Zaman, kimlik, kod ve teknik değer"},
+    "ibmPlexSans": {"name":"IBM Plex Sans","weights":[400,700],"usage":"Yoğun tablo ve operasyon ekranı"},
+    "manrope": {"name":"Manrope","weights":[400,700],"usage":"Daha sade ürün arayüzü alternatifi"},
+    "lora": {"name":"Lora","weights":[400,700],"usage":"Uzun kılavuz, araştırma ve rapor metni"}
+  },
+  "roles": {
+    "display":{"font":"spaceGrotesk","size":"clamp(2.25rem, 1.75rem + 2.2vw, 3.5rem)","lineHeight":1.08,"weight":700,"tracking":"-0.035em"},
+    "page-title":{"font":"spaceGrotesk","size":"clamp(1.75rem, 1.48rem + 1vw, 2.5rem)","lineHeight":1.15,"weight":700,"tracking":"-0.025em"},
+    "section-title":{"font":"spaceGrotesk","size":"clamp(1.25rem, 1.12rem + 0.45vw, 1.625rem)","lineHeight":1.24,"weight":700,"tracking":"-0.015em"},
+    "subheading":{"font":"inter","size":"1.125rem","lineHeight":1.4,"weight":700,"tracking":"normal"},
+    "body":{"font":"inter","size":"1rem","lineHeight":1.55,"weight":400,"tracking":"normal"},
+    "body-small":{"font":"inter","size":"0.875rem","lineHeight":1.5,"weight":400,"tracking":"normal"},
+    "label":{"font":"inter","size":"0.875rem","lineHeight":1.35,"weight":700,"tracking":"normal"},
+    "caption":{"font":"inter","size":"0.8125rem","lineHeight":1.45,"weight":400,"tracking":"normal"},
+    "metric":{"font":"inter","size":"clamp(1.375rem, 1.2rem + 0.7vw, 2rem)","lineHeight":1.2,"weight":700,"tracking":"-0.02em","numbers":"tabular-nums"},
+    "code":{"font":"dmMono","size":"0.875rem","lineHeight":1.5,"weight":400,"tracking":"normal","numbers":"tabular-nums"}
+  }
+}

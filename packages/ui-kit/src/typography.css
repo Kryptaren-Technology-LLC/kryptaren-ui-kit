@@ -1,0 +1,38 @@
+/* Generated Kryptaren typography, no remote font loading. */
+@font-face{font-family:"Kryptaren Inter";src:url("../assets/fonts/Inter_400Regular.ttf") format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:"Kryptaren Inter";src:url("../assets/fonts/Inter_700Bold.ttf") format("truetype");font-weight:700;font-display:swap}
+@font-face{font-family:"Kryptaren Space Grotesk";src:url("../assets/fonts/SpaceGrotesk_700Bold.ttf") format("truetype");font-weight:700;font-display:swap}
+@font-face{font-family:"Kryptaren DM Mono";src:url("../assets/fonts/DMMono_400Regular.ttf") format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:"Kryptaren IBM Plex Sans";src:url("../assets/fonts/IBMPlexSans_400Regular.ttf") format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:"Kryptaren IBM Plex Sans";src:url("../assets/fonts/IBMPlexSans_700Bold.ttf") format("truetype");font-weight:700;font-display:swap}
+@font-face{font-family:"Kryptaren Manrope";src:url("../assets/fonts/Manrope_400Regular.ttf") format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:"Kryptaren Manrope";src:url("../assets/fonts/Manrope_700Bold.ttf") format("truetype");font-weight:700;font-display:swap}
+@font-face{font-family:"Kryptaren Lora";src:url("../assets/fonts/Lora_400Regular.ttf") format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:"Kryptaren Lora";src:url("../assets/fonts/Lora_700Bold.ttf") format("truetype");font-weight:700;font-display:swap}
+:where([data-kr-theme],.kr-typography){
+ --kr-font-ui:"Kryptaren Inter",system-ui,sans-serif;
+ --kr-font-body:var(--kr-font-ui);
+ --kr-font-display:"Kryptaren Space Grotesk","Kryptaren Inter",system-ui,sans-serif;
+ --kr-font-mono:"Kryptaren DM Mono","Kryptaren Inter",ui-monospace,monospace;
+ --kr-font-ops:"Kryptaren IBM Plex Sans","Kryptaren Inter",system-ui,sans-serif;
+ --kr-font-product:"Kryptaren Manrope","Kryptaren Inter",system-ui,sans-serif;
+ --kr-font-editorial:"Kryptaren Lora",Georgia,serif;
+}
+:where([data-kr-type="ops"]){--kr-font-body:var(--kr-font-ops)}
+:where([data-kr-type="product"]){--kr-font-body:var(--kr-font-product)}
+:where([data-kr-type="editorial"]){--kr-font-body:var(--kr-font-editorial)}
+.kr-type-display{font-family:var(--kr-font-display);font-size:clamp(2.25rem, 1.75rem + 2.2vw, 3.5rem);line-height:1.08;font-weight:700;letter-spacing:-0.035em;overflow-wrap:anywhere}
+.kr-type-page-title{font-family:var(--kr-font-display);font-size:clamp(1.75rem, 1.48rem + 1vw, 2.5rem);line-height:1.15;font-weight:700;letter-spacing:-0.025em;overflow-wrap:anywhere}
+.kr-type-section-title{font-family:var(--kr-font-display);font-size:clamp(1.25rem, 1.12rem + 0.45vw, 1.625rem);line-height:1.24;font-weight:700;letter-spacing:-0.015em;overflow-wrap:anywhere}
+.kr-type-subheading{font-family:var(--kr-font-body);font-size:1.125rem;line-height:1.4;font-weight:700;letter-spacing:normal;overflow-wrap:anywhere}
+.kr-type-body{font-family:var(--kr-font-body);font-size:1rem;line-height:1.55;font-weight:400;letter-spacing:normal;overflow-wrap:anywhere}
+.kr-type-body-small{font-family:var(--kr-font-body);font-size:0.875rem;line-height:1.5;font-weight:400;letter-spacing:normal;overflow-wrap:anywhere}
+.kr-type-label{font-family:var(--kr-font-body);font-size:0.875rem;line-height:1.35;font-weight:700;letter-spacing:normal;overflow-wrap:anywhere}
+.kr-type-caption{font-family:var(--kr-font-body);font-size:0.8125rem;line-height:1.45;font-weight:400;letter-spacing:normal;overflow-wrap:anywhere}
+.kr-type-metric{font-family:var(--kr-font-body);font-size:clamp(1.375rem, 1.2rem + 0.7vw, 2rem);line-height:1.2;font-weight:700;letter-spacing:-0.02em;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+.kr-type-code{font-family:var(--kr-font-mono);font-size:0.875rem;line-height:1.5;font-weight:400;letter-spacing:normal;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+.kr-prose{max-inline-size:68ch;font-family:var(--kr-font-editorial);font-size:1.0625rem;line-height:1.7;overflow-wrap:anywhere}
+.kr-prose :where(h1,h2,h3){font-family:var(--kr-font-display);line-height:1.2}
+.kr-prose :where(p,ul,ol,blockquote){margin-block:.85em}
+.kr-prose :where(code,pre){font-family:var(--kr-font-mono)}
+.kr-prose pre{overflow:auto;max-inline-size:100%}

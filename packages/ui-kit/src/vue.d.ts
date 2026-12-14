@@ -1,0 +1,73 @@
+import type { DefineComponent, PropType } from 'vue';
+import type { IconName } from './icons.js';
+import type { ProjectAccent } from "./theme.js";
+import type { Theme, LogoKind, ShieldKind, ShieldMotion } from './index.js';
+export type SidebarVariant = 'simple'|'dual-tier'|'slim'|'dividers'|'headings';
+export interface SidebarItem { id?:string; label:string; href:string; icon?:IconName; count?:number }
+export interface SidebarGroup { id?:string; title?:string; items:SidebarItem[] }
+export interface SidebarWorkspace { id:string; label:string; icon?:IconName; groups?:SidebarGroup[] }
+export interface SidebarAccount { label:string; detail?:string }
+export const KryptarenSidebar: DefineComponent<{
+ variant:PropType<SidebarVariant>; brand:StringConstructor; label:StringConstructor; activePath:StringConstructor;
+ groups:PropType<SidebarGroup[]>; workspaces:PropType<SidebarWorkspace[]>; activeWorkspace:StringConstructor;
+ account:PropType<SidebarAccount|null>; searchable:BooleanConstructor
+}>;
+export const KryptarenAppShell: DefineComponent<{theme:PropType<Theme|'auto'>; accent:PropType<ProjectAccent>}>;
+export const KryptarenIcon: DefineComponent<{name:PropType<IconName>;size:NumberConstructor;strokeWidth:NumberConstructor;color:StringConstructor;label:StringConstructor;decorative:BooleanConstructor}>;
+export const KryptarenButton: DefineComponent<{variant:StringConstructor;size:StringConstructor;disabled:BooleanConstructor}>;
+export const KryptarenBadge: DefineComponent<{tone:StringConstructor;theme:StringConstructor;custom:Record<string, unknown>}>;
+export const KryptarenShieldBadge: DefineComponent<{kind:PropType<ShieldKind>;theme:PropType<Theme>;motion:PropType<ShieldMotion>;label:StringConstructor;paused:BooleanConstructor}>;
+export const KryptarenInput: DefineComponent<{label:StringConstructor;hint:StringConstructor;modelValue:StringConstructor}>;
+export const KryptarenCheckbox: DefineComponent<{modelValue:BooleanConstructor;label:StringConstructor;disabled:BooleanConstructor}>;
+export const KryptarenSwitch: DefineComponent<{modelValue:BooleanConstructor;label:StringConstructor;disabled:BooleanConstructor}>;
+export const KryptarenRadio: DefineComponent<{modelValue:StringConstructor;value:StringConstructor;label:StringConstructor;name:StringConstructor;disabled:BooleanConstructor}>;
+export const KryptarenRadioGroup: DefineComponent<{modelValue:StringConstructor;options:PropType<unknown[]>;label:StringConstructor;name:StringConstructor}>;
+export const KryptarenButtonGroup: DefineComponent<{modelValue:StringConstructor;options:PropType<unknown[]>}>;
+export const KryptarenSelect: DefineComponent<{modelValue:StringConstructor;options:PropType<unknown[]>;label:StringConstructor;hint:StringConstructor}>;
+export const KryptarenMultiSelect: DefineComponent<{modelValue:PropType<string[]>;options:PropType<unknown[]>;label:StringConstructor}>;
+export const KryptarenTextarea: DefineComponent<{modelValue:StringConstructor;label:StringConstructor;hint:StringConstructor}>;
+export const KryptarenSlider: DefineComponent<{modelValue:NumberConstructor;min:NumberConstructor;max:NumberConstructor;step:NumberConstructor;label:StringConstructor}>;
+export const KryptarenVerificationCode: DefineComponent<{modelValue:StringConstructor;length:NumberConstructor;label:StringConstructor}>;
+export const KryptarenDropdown: DefineComponent<{label:StringConstructor}>;
+export const KryptarenModal: DefineComponent<{open:BooleanConstructor;title:StringConstructor}>;
+export const KryptarenTable: DefineComponent<{columns:PropType<unknown[]>;rows:PropType<unknown[]>;caption:StringConstructor}>;
+export const KryptarenGrid: DefineComponent<{gap:StringConstructor;subgrid:BooleanConstructor}>;
+export const KryptarenGridItem: DefineComponent<{span:PropType<number|string>;start:PropType<number|string>;spanMd:PropType<number|string>;startMd:PropType<number|string>;spanLg:PropType<number|string>;startLg:PropType<number|string>}>;
+export const KryptarenContainer: DefineComponent<{fluid:BooleanConstructor;dashboard:BooleanConstructor;readable:BooleanConstructor}>;
+export const KryptarenStack: DefineComponent<{gap:StringConstructor;align:StringConstructor}>;
+export const KryptarenCluster: DefineComponent<{gap:StringConstructor;align:StringConstructor}>;
+export const KryptarenFilterBar: DefineComponent<{query:StringConstructor;placeholder:StringConstructor;filters:PropType<unknown[]>}>;
+export const KryptarenAdvancedTable: DefineComponent<{columns:PropType<unknown[]>;rows:PropType<unknown[]>;loading:BooleanConstructor;caption:StringConstructor;sortKey:StringConstructor;sortDir:StringConstructor;page:NumberConstructor;pageSize:NumberConstructor;total:NumberConstructor}>;
+export const KryptarenTabs: DefineComponent<{modelValue:StringConstructor;items:PropType<unknown[]>}>;
+export const KryptarenBreadcrumb: DefineComponent<{items:PropType<unknown[]>}>;
+export const KryptarenDrawer: DefineComponent<{open:BooleanConstructor;title:StringConstructor}>;
+export const KryptarenAlert: DefineComponent<{tone:StringConstructor;title:StringConstructor}>;
+export const KryptarenNotification: DefineComponent<{tone:StringConstructor;title:StringConstructor}>;
+export const KryptarenStepper: DefineComponent<{steps:PropType<unknown[]>;current:NumberConstructor}>;
+export const KryptarenAuthFlow: DefineComponent<{mode:StringConstructor;modelValue:PropType<Record<string,unknown>>;codeLength:NumberConstructor;cooldownUntil:NumberConstructor;expiresAt:NumberConstructor;error:StringConstructor;loading:BooleanConstructor}>;
+export const KryptarenMetricCard: DefineComponent<{label:StringConstructor;value:PropType<string|number>;change:StringConstructor;tone:StringConstructor}>;
+export const KryptarenChart: DefineComponent<{title:StringConstructor;type:StringConstructor;data:PropType<Record<string,unknown>>;points:PropType<unknown[]>;loading:BooleanConstructor;error:StringConstructor}>;
+export const KryptarenDatePicker: DefineComponent<{modelValue:StringConstructor;year:NumberConstructor;month:NumberConstructor;locale:StringConstructor}>;
+export const KryptarenAgenda: DefineComponent<{events:PropType<unknown[]>;locale:StringConstructor}>;
+export const KryptarenWizard: DefineComponent<{steps:PropType<unknown[]>;current:NumberConstructor}>;
+export const KryptarenHelper: DefineComponent<{label:StringConstructor;text:StringConstructor}>;
+export const KryptarenCookiePreferences: DefineComponent<{open:BooleanConstructor}>;
+export const KryptarenLateral: DefineComponent<{side:StringConstructor;open:BooleanConstructor;title:StringConstructor}>;
+export const KryptarenMegaMenu: DefineComponent<{open:BooleanConstructor;items:PropType<unknown[]>}>;
+export const KryptarenGlobalSearch: DefineComponent<{open:BooleanConstructor;items:PropType<unknown[]>;providers:PropType<string[]>}>;
+export const KryptarenBrandLogo: DefineComponent<{kind:PropType<LogoKind>;theme:PropType<Theme>;alt:StringConstructor}>;
+export const KryptarenShield: DefineComponent<{kind:PropType<ShieldKind>;theme:PropType<Theme>;motion:PropType<ShieldMotion>;duration:NumberConstructor;label:StringConstructor;paused:BooleanConstructor}>;
+export const KryptarenDataViewShell: DefineComponent<Record<string, unknown>>;
+export const KryptarenViewSwitcher: DefineComponent<Record<string, unknown>>;
+export const KryptarenViewToolbar: DefineComponent<Record<string, unknown>>;
+export const KryptarenDataGrid: DefineComponent<Record<string, unknown>>;
+export const KryptarenKanbanBoard: DefineComponent<Record<string, unknown>>;
+export const KryptarenKanbanCard: DefineComponent<Record<string, unknown>>;
+export const KryptarenRecordGallery: DefineComponent<Record<string, unknown>>;
+export const KryptarenRecordCard: DefineComponent<Record<string, unknown>>;
+export const KryptarenSchemaForm: DefineComponent<Record<string, unknown>>;
+export const KryptarenRecordCalendar: DefineComponent<Record<string, unknown>>;
+export const KryptarenRecordTimeline: DefineComponent<Record<string, unknown>>;
+export const KryptarenRecordDetailsPanel: DefineComponent<Record<string, unknown>>;
+export const KryptarenIconEmojiPicker: DefineComponent<Record<string, unknown>>;
+export const KryptarenFlagPicker: DefineComponent<Record<string, unknown>>;

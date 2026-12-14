@@ -37,3 +37,13 @@ The separate CLI scaffolds project files. The `kryptaren-ui-mcp` command supplie
 
 Public download does not grant the right to integrate or ship the Kit. Product, client, and production use require a written license from Kryptaren Technology LLC. See [LICENSE](LICENSE). Third-party fonts and flags retain their own notices.
 
+
+## Source code
+
+- [UI Kit source](packages/ui-kit/src): React and Vue components, styles, and type definitions.
+- [CLI source](packages/ui-kit-cli/bin): the executable that sets up the kit in a project.
+- [MCP source](packages/ui-kit/scripts/kryptaren-mcp.mjs): the local component discovery server.
+
+Run the source tests with `node --test packages/ui-kit/test/*.test.mjs`. To regenerate the Safir CSS tokens and embedded SVGs after editing the source assets, run `node packages/ui-kit/scripts/generate.mjs`.
+
+The source is visible for review. Its use remains subject to the [commercial license](LICENSE).

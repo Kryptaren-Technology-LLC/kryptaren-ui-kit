@@ -1,0 +1,1 @@
+export function safeInternalHref(value){const raw=String(value??'');if(/[\u0000-\u001f\u007f]/.test(raw)||raw.startsWith('//'))return null;if(raw.startsWith('#'))return raw;if(raw.startsWith('/')&&!raw.startsWith('///'))return raw;return null;}

@@ -1,0 +1,393 @@
+{
+  "palette": "Safir",
+  "status": "Kryptaren ana UI paleti: Grafit yüzeyler, Safir vurgu",
+  "scope": "Açık ve koyu ürün arayüzlerinde varsayılan Grafit zeminler ve Safir etkileşim vurgusu. Kurumsal logo, sosyal medya paleti, güvenlik kalkanları, durum renkleri ve alt proje accent renkleri korunur.",
+  "accent": {
+    "acik": "#1254C0",
+    "koyu": "#8BB5FF"
+  },
+  "groups": {
+    "YÜZEY VE METİN": [
+      [
+        "canvas",
+        "Sayfa zemini"
+      ],
+      [
+        "panel",
+        "Panel / kart"
+      ],
+      [
+        "sidebar",
+        "Kenar çubuğu"
+      ],
+      [
+        "raised",
+        "Yükseltilmiş yüzey"
+      ],
+      [
+        "sunken",
+        "Gömülü yüzey"
+      ],
+      [
+        "overlay",
+        "Katman karartma"
+      ],
+      [
+        "line",
+        "Kenar çizgisi"
+      ],
+      [
+        "lineStrong",
+        "Güçlü sınır"
+      ],
+      [
+        "ink",
+        "Ana metin"
+      ],
+      [
+        "weak",
+        "İkincil metin"
+      ],
+      [
+        "subtle",
+        "Yardımcı metin"
+      ],
+      [
+        "inverse",
+        "Ters metin"
+      ],
+      [
+        "disabledInk",
+        "Pasif metin"
+      ],
+      [
+        "shadow",
+        "Gölge"
+      ]
+    ],
+    "ETKİLEŞİM VE FORM": [
+      [
+        "action",
+        "Accent / ana buton"
+      ],
+      [
+        "actionText",
+        "Ana buton yazısı"
+      ],
+      [
+        "actionHover",
+        "Ana buton hover"
+      ],
+      [
+        "actionPressed",
+        "Ana buton basılı"
+      ],
+      [
+        "focus",
+        "Klavye odak halkası"
+      ],
+      [
+        "actionDisabled",
+        "Pasif buton zemini"
+      ],
+      [
+        "secondary",
+        "İkincil buton"
+      ],
+      [
+        "secondaryText",
+        "İkincil buton yazısı"
+      ],
+      [
+        "secondaryHover",
+        "İkincil buton hover"
+      ],
+      [
+        "secondaryPressed",
+        "İkincil buton basılı"
+      ],
+      [
+        "ghostHover",
+        "Saydam buton hover"
+      ],
+      [
+        "ghostPressed",
+        "Saydam buton basılı"
+      ],
+      [
+        "link",
+        "Bağlantı"
+      ],
+      [
+        "linkHover",
+        "Bağlantı hover"
+      ],
+      [
+        "linkVisited",
+        "Ziyaret edilmiş link"
+      ],
+      [
+        "select",
+        "Seçim zemini"
+      ],
+      [
+        "selectedInk",
+        "Seçili öğe yazısı"
+      ],
+      [
+        "input",
+        "Alan zemini"
+      ],
+      [
+        "inputLine",
+        "Alan sınırı"
+      ],
+      [
+        "placeholder",
+        "Yer tutucu"
+      ],
+      [
+        "invalidLine",
+        "Hatalı alan sınırı"
+      ],
+      [
+        "checkmark",
+        "Onay işareti"
+      ]
+    ],
+    "DURUMLAR VE GRAFİK": [
+      [
+        "info",
+        "Bilgi yazısı / ikon"
+      ],
+      [
+        "infoBg",
+        "Bilgi zemini"
+      ],
+      [
+        "infoLine",
+        "Bilgi kenarı"
+      ],
+      [
+        "success",
+        "Başarı yazısı / ikon"
+      ],
+      [
+        "successBg",
+        "Başarı zemini"
+      ],
+      [
+        "successLine",
+        "Başarı kenarı"
+      ],
+      [
+        "warning",
+        "Uyarı yazısı / ikon"
+      ],
+      [
+        "warningBg",
+        "Uyarı zemini"
+      ],
+      [
+        "warningLine",
+        "Uyarı kenarı"
+      ],
+      [
+        "danger",
+        "Kritik yazısı / ikon"
+      ],
+      [
+        "dangerBg",
+        "Kritik zemini"
+      ],
+      [
+        "dangerLine",
+        "Kritik kenarı"
+      ],
+      [
+        "dangerAction",
+        "Kritik buton"
+      ],
+      [
+        "dangerHover",
+        "Kritik buton hover"
+      ],
+      [
+        "dangerPressed",
+        "Kritik buton basılı"
+      ],
+      [
+        "dangerActionText",
+        "Kritik buton yazısı"
+      ],
+      [
+        "chart1",
+        "Grafik seri 1"
+      ],
+      [
+        "chart2",
+        "Grafik seri 2"
+      ],
+      [
+        "chart3",
+        "Grafik seri 3"
+      ],
+      [
+        "chart4",
+        "Grafik seri 4"
+      ],
+      [
+        "chart5",
+        "Grafik seri 5"
+      ],
+      [
+        "chartGrid",
+        "Grafik kılavuz çizgisi"
+      ]
+    ]
+  },
+  "ui": {
+    "acik": {
+      "canvas": "#F0F0EF",
+      "panel": "#FFFFFF",
+      "sidebar": "#E8E8E7",
+      "line": "#D0D0CE",
+      "ink": "#1B1C1E",
+      "weak": "#505156",
+      "action": "#1254C0",
+      "actionText": "#FFFFFF",
+      "select": "#DDDEDF",
+      "success": "#156246",
+      "warning": "#7D4D00",
+      "danger": "#96353D",
+      "successBg": "#DAEFE5",
+      "warningBg": "#FFF0CB",
+      "dangerBg": "#F8E2E5",
+      "raised": "#FFFFFF",
+      "sunken": "#E4E4E3",
+      "overlay": "#050B14A6",
+      "shadow": "#0D1E3726",
+      "lineStrong": "#787A7D",
+      "subtle": "#626467",
+      "inverse": "#FFFFFF",
+      "disabledInk": "#787A7D",
+      "input": "#FFFFFF",
+      "actionHover": "#104BAB",
+      "actionPressed": "#0E4298",
+      "focus": "#1254C0",
+      "actionDisabled": "#E3E3E2",
+      "secondary": "#FFFFFF",
+      "secondaryText": "#1254C0",
+      "secondaryHover": "#E9E9E8",
+      "secondaryPressed": "#DDDEDF",
+      "ghostHover": "#E8E8E7",
+      "ghostPressed": "#DDDEDF",
+      "link": "#1254C0",
+      "linkHover": "#0F47A1",
+      "linkVisited": "#61529F",
+      "selectedInk": "#1B1C1E",
+      "inputLine": "#787A7D",
+      "placeholder": "#626467",
+      "invalidLine": "#96353D",
+      "checkmark": "#FFFFFF",
+      "info": "#2353A5",
+      "infoBg": "#E4EEFF",
+      "infoLine": "#2353A5",
+      "successLine": "#156246",
+      "warningLine": "#7D4D00",
+      "dangerLine": "#96353D",
+      "dangerAction": "#A12539",
+      "dangerHover": "#912133",
+      "dangerPressed": "#811E2E",
+      "dangerActionText": "#FFFFFF",
+      "chartGrid": "#D0D0CE",
+      "chart1": "#1254C0",
+      "chart2": "#6B4C9D",
+      "chart3": "#06746B",
+      "chart4": "#A15C20",
+      "chart5": "#A04370"
+    },
+    "koyu": {
+      "canvas": "#171819",
+      "panel": "#222325",
+      "sidebar": "#1B1C1E",
+      "line": "#3C3E41",
+      "ink": "#F1F2F3",
+      "weak": "#B8BABE",
+      "action": "#8BB5FF",
+      "actionText": "#111B25",
+      "select": "#313338",
+      "success": "#91DAB9",
+      "warning": "#FFD07B",
+      "danger": "#FFADB4",
+      "successBg": "#1D3C34",
+      "warningBg": "#453723",
+      "dangerBg": "#462C35",
+      "raised": "#2C2D30",
+      "sunken": "#121314",
+      "overlay": "#050B14A6",
+      "shadow": "#00000042",
+      "lineStrong": "#7E8084",
+      "subtle": "#A2A4A8",
+      "inverse": "#171819",
+      "disabledInk": "#85878B",
+      "input": "#171819",
+      "actionHover": "#98BDFF",
+      "actionPressed": "#A3C5FF",
+      "focus": "#8BB5FF",
+      "actionDisabled": "#303135",
+      "secondary": "#222325",
+      "secondaryText": "#8BB5FF",
+      "secondaryHover": "#2C2D30",
+      "secondaryPressed": "#313338",
+      "ghostHover": "#28292C",
+      "ghostPressed": "#313338",
+      "link": "#8BB5FF",
+      "linkHover": "#9EC1FF",
+      "linkVisited": "#CCB1F0",
+      "selectedInk": "#F1F2F3",
+      "inputLine": "#7E8084",
+      "placeholder": "#A2A4A8",
+      "invalidLine": "#FFADB4",
+      "checkmark": "#111B25",
+      "info": "#A4C3FF",
+      "infoBg": "#233957",
+      "infoLine": "#A4C3FF",
+      "successLine": "#91DAB9",
+      "warningLine": "#FFD07B",
+      "dangerLine": "#FFADB4",
+      "dangerAction": "#FFA8B8",
+      "dangerHover": "#FFB1BF",
+      "dangerPressed": "#FFB9C6",
+      "dangerActionText": "#211016",
+      "chartGrid": "#3C3E41",
+      "chart1": "#8BB5FF",
+      "chart2": "#8263CC",
+      "chart3": "#41B8B2",
+      "chart4": "#F4AB72",
+      "chart5": "#E88DA8"
+    }
+  },
+  "contrast_checks": {
+    "acik": {
+      "ink": 17.053,
+      "weak": 7.917,
+      "actionText": 6.874,
+      "placeholder": 5.935,
+      "success": 6.089,
+      "warning": 6.333,
+      "danger": 5.917,
+      "dangerActionText": 7.397
+    },
+    "koyu": {
+      "ink": 14.032,
+      "weak": 8.093,
+      "actionText": 8.408,
+      "placeholder": 7.122,
+      "success": 7.398,
+      "warning": 7.984,
+      "danger": 7.11,
+      "dangerActionText": 10.036
+    }
+  }
+}

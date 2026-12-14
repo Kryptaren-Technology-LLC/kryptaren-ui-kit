@@ -1,0 +1,89 @@
+{
+  "name": "@kryptaren/ui-kit",
+  "version": "0.5.8-preview.5",
+  "private": false,
+  "publishConfig": {
+    "access": "public",
+    "tag": "preview"
+  },
+  "description": "Kryptaren Technology LLC UI foundations",
+  "license": "SEE LICENSE IN LICENSE",
+  "type": "module",
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "bin": {
+    "kryptaren-ui-mcp": "scripts/kryptaren-mcp.mjs"
+  },
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    },
+    "./react": {
+      "types": "./src/react.d.ts",
+      "default": "./src/react.js"
+    },
+    "./styles.css": "./src/styles.css",
+    "./tokens.css": "./src/tokens.css",
+    "./tokens.json": "./assets/safir.json",
+    "./assets/*": "./assets/*",
+    "./vue": {
+      "types": "./src/vue.d.ts",
+      "default": "./src/vue.js"
+    },
+    "./icons": {
+      "types": "./src/icons.d.ts",
+      "default": "./src/icons.js"
+    },
+    "./sidebar.css": "./src/sidebar.css",
+    "./theme": {
+      "types": "./src/theme.d.ts",
+      "default": "./src/theme.js"
+    },
+    "./layout": {
+      "types": "./src/layout.d.ts",
+      "default": "./src/layout.js"
+    },
+    "./account": {
+      "default": "./src/account.js"
+    },
+    "./charts": {
+      "default": "./src/charts.js"
+    }
+  },
+  "files": [
+    "src",
+    "assets/flags",
+    "assets/fonts",
+    "assets/logos",
+    "assets/shields",
+    "assets/safir.json",
+    "assets/themes.json",
+    "assets/typography.json",
+    "README.md",
+    "docs-playground/catalog.json",
+    "docs/integrations.md",
+    "docs/layout.md",
+    "docs/flags.md",
+    "scripts/kryptaren-mcp.mjs",
+    "LICENSE"
+  ],
+  "peerDependencies": {
+    "react": "^18 || ^19",
+    "vue": "^3.5.0"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    },
+    "vue": {
+      "optional": true
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Kryptaren-Technology-LLC/kryptaren-ui-kit.git"
+  },
+  "homepage": "https://github.com/Kryptaren-Technology-LLC/kryptaren-ui-kit"
+}

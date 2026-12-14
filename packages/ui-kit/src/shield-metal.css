@@ -1,0 +1,23 @@
+/* Settled faces remain the approved SVG. Only the spin adds a solid body. */
+.kr-metal-viewport{
+  container-type:inline-size;
+  --kr-metal-depth:14cqw;
+  --kr-metal-half:7cqw;
+  --kr-metal-tint:#7e8c99;
+}
+.kr-metal-viewport[data-metal-kind=green]{--kr-metal-tint:#76988b}
+.kr-metal-viewport[data-metal-kind=warning]{--kr-metal-tint:#a78c5d}
+.kr-metal-viewport[data-metal-kind=critical]{--kr-metal-tint:#a47a82}
+.kr-metal-wall{
+  position:absolute;display:block;
+  left:var(--wall-x);top:var(--wall-y);width:var(--wall-w);height:var(--kr-metal-depth);
+  transform:translate(-50%,-50%) rotateZ(var(--wall-a)) rotateX(90deg);
+  background:linear-gradient(to bottom,#343f49 0%,#dce5eb 6%,var(--kr-metal-tint) 14%,color-mix(in srgb, var(--kr-metal-tint) calc(var(--wall-light) * 80%), #1f2b36) 22%,#292f38 27%,var(--kr-metal-tint) 47%,#b5bec5 73%,#34404b 84%,#dce5eb 93%,#53616e 100%);
+  opacity:1;
+}
+.kr-metal-face-front{transform:translateZ(var(--kr-metal-half))}
+.kr-metal-face-back{transform:rotateY(180deg) translateZ(var(--kr-metal-half))}
+@media(prefers-reduced-motion:reduce){
+  .kr-metal-wall{display:none}
+  .kr-metal-face-front{transform:none}
+}
