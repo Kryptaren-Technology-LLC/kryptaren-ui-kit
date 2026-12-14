@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 398" role="img" aria-labelledby="title desc">
+<title id="title">Kryptaren UI Kit</title><desc id="desc">Graphic illustration of the graphite and Safir color system, with a simple component preview.</desc>
+<rect width="1080" height="398" rx="22" fill="#171819"/>
+<path d="M32 339H1048M32 59H1048" stroke="#3C3E41"/>
+<text x="50" y="39" fill="#B8BABE" font-family="monospace" font-size="13" letter-spacing="2.3">KRYPTAREN TECHNOLOGY LLC</text>
+<text x="50" y="155" fill="#F1F2F3" font-family="system-ui,sans-serif" font-weight="700" font-size="57" letter-spacing="-2">Kryptaren UI Kit</text>
+<text x="52" y="195" fill="#B8BABE" font-family="system-ui,sans-serif" font-size="21">Components for React and Vue.</text>
+<circle cx="60" cy="260" r="8" fill="#8BB5FF"/><text x="78" y="265" fill="#F1F2F3" font-family="system-ui,sans-serif" font-size="15">Safir accent</text>
+<circle cx="209" cy="260" r="8" fill="#222325" stroke="#7E8084"/><text x="227" y="265" fill="#F1F2F3" font-family="system-ui,sans-serif" font-size="15">Graphite surfaces</text>
+<g transform="translate(588 87)">
+<rect width="442" height="226" rx="13" fill="#222325" stroke="#3C3E41"/>
+<path d="M0 47H442M0 179H442M104 47V179" stroke="#3C3E41"/>
+<circle cx="22" cy="24" r="4" fill="#91DAB9"/>
+<text x="35" y="29" fill="#F1F2F3" font-family="system-ui,sans-serif" font-weight="600" font-size="14">Component preview</text>
+<text x="16" y="80" fill="#A2A4A8" font-family="system-ui,sans-serif" font-size="12">Foundation</text>
+<rect x="12" y="91" width="80" height="28" rx="5" fill="#233957"/>
+<text x="23" y="110" fill="#8BB5FF" font-family="system-ui,sans-serif" font-size="13">Button</text>
+<text x="21" y="144" fill="#B8BABE" font-family="system-ui,sans-serif" font-size="13">Badge</text>
+<rect x="191" y="83" width="166" height="52" rx="9" fill="#8BB5FF"/>
+<text x="274" y="115" text-anchor="middle" fill="#111B25" font-family="system-ui,sans-serif" font-weight="700" font-size="15">Save changes</text>
+<text x="18" y="207" fill="#A2A4A8" font-family="monospace" font-size="12">Preview  /  Button  /  Primary</text>
+</g>
+<text x="50" y="370" fill="#A2A4A8" font-family="monospace" font-size="13" letter-spacing="1.0">DESIGN SYSTEM  /  DEVELOPER PREVIEW</text>
+</svg>
+

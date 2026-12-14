@@ -1,44 +1,39 @@
 # Kryptaren UI Kit
 
-A proprietary UI kit by **Kryptaren Technology LLC** for building readable, responsive product interfaces with React/Next.js and Vue/Nuxt. The visual system uses graphite surfaces, Sapphire accents, and coordinated light and dark themes.
+![Kryptaren UI Kit. Graphite surfaces, a Sapphire primary action, and a compact component preview.](assets/ui-kit-preview.svg)
 
-> **Release status:** This repository is the public home for release notes and approved downloads. The first public preview has not been released yet.
+We built Kryptaren UI Kit for software people use every day: dashboards, data views, account flows, and the controls that connect them. React and Vue use the same graphite surfaces, Safir accents, and light and dark tokens.
 
-## What the kit covers
+This first preview is for testing integrations. Build and install checks cover the shipped packages; the Docs and Playground are still being refined. We aren't tagging this release as `latest`.
 
-- Theme tokens, layout primitives, typography, and original icons.
-- Form controls, navigation, dialogs, alerts, badges, and animated security shields.
-- Data grids, Kanban, galleries, calendars, timelines, metrics, and charts.
-- A separate project CLI and a local, read-only MCP tool for component discovery.
+## Get the preview
 
-Release notes will distinguish shipped features and tested examples from work in progress.
+- [UI Kit package](releases/v0.5.8-preview.5/kryptaren-ui-kit-0.5.8-preview.5.tgz)
+- [CLI package](releases/v0.5.8-preview.5/kryptaren-ui-kit-cli-0.1.4-preview.1.tgz)
+- [SHA-256 checksums](releases/v0.5.8-preview.5/SHA256SUMS)
 
-## Quick start
-
-After a preview is published, and once you have the appropriate license:
+Download the archive you need and install it from your project:
 
 ```sh
-npm install @kryptaren/ui-kit@preview
+npm install ./kryptaren-ui-kit-0.5.8-preview.5.tgz
 ```
 
-Import the kit stylesheet once at your application entry point. Then import components from the public framework entry point:
+When using npmjs, install the `preview` tag rather than relying on the default tag.
+
+## Use a component
+
+Import the stylesheet once at your application entry point. Put `data-kr-theme="light"` or `data-kr-theme="dark"` on the app root.
 
 ```ts
-// React / Next.js
 import '@kryptaren/ui-kit/styles.css'
 import { Button } from '@kryptaren/ui-kit/react'
 ```
 
-```ts
-// Vue / Nuxt
-import '@kryptaren/ui-kit/styles.css'
-import { KryptarenButton } from '@kryptaren/ui-kit/vue'
-```
+For Vue or Nuxt, import `KryptarenButton` from `@kryptaren/ui-kit/vue`. The package's React and Vue entry points also include navigation, charts, forms, and data-view components.
 
-## Docs, Playground, and developer tools
-
-The Docs and Playground will show real package components with synthetic examples. They do not use customer data or expose the MCP tool as a network service. CLI and MCP setup instructions will accompany the preview.
+The separate CLI scaffolds project files. The `kryptaren-ui-mcp` command supplied by the UI package runs locally over stdio and answers component and icon lookups. It doesn't open a public server.
 
 ## Commercial license
 
-**This is not an open-source project.** The repository and release packages may be publicly visible; visibility does not grant permission to integrate or ship the kit. Product, client, or production use requires a separate written license from Kryptaren Technology LLC. See [LICENSE](./LICENSE). Third-party materials keep their own licenses and notices.
+Public download does not grant the right to integrate or ship the Kit. Product, client, and production use require a written license from Kryptaren Technology LLC. See [LICENSE](LICENSE). Third-party fonts and flags retain their own notices.
+
